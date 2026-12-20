@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Akihiko.KIgure's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 8, Total Commits  (last year) : 5640, Total PRs: 1921, Total Issues: 1815, Contributed to (last year): 16</desc>
+        <desc id="descId">Total Stars Earned: 8, Total Commits  (last year) : 5647, Total PRs: 1923, Total Issues: 1818, Contributed to (last year): 16</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 77.30776565027914;
+        stroke-dashoffset: 77.2119164383495;
       }
     }
   
